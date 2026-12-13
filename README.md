@@ -21,7 +21,7 @@ The numerical editor now resolves unsaved edits **before** reading the selected 
 
 ## Verification
 
-Both apps compiled against the .NET Framework 4.8 reference assemblies. All 16 portable scoring and numeric-file checks passed. The automated Windows smoke test covers the actual forms, scoring, and grid editing by calling the app methods; it does not operate the native file dialogs.
+Both revised apps built on Windows and passed the automated WinForms smoke test. All 16 portable scoring and numeric-file checks also passed. The Windows test exercises the actual forms, scoring, and grid editing, but does not operate the native file dialogs.
 
 To check the revised dialog flow, use a disposable copy of the sample file. Edit a value, open that same file again, choose **Yes** to save, and save to the original sample copy. The edited value should remain visible after reopening.
 
